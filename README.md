@@ -80,27 +80,23 @@
 <tr>
   <td align="center" width="33%">
     <br/>
-    <a href="https://github.com/Sergiibut05">
-      <img src="https://img.shields.io/badge/Sergii_Buturlia-Full--Stack_Lead-C8956C?style=for-the-badge&labelColor=1C1410"/>
+    <a href="https://github.com/Sergiibut05" target="_blank">
+      <img src="https://img.shields.io/badge/Sergii_Buturlia-Full_Stack-C8956C?style=for-the-badge&labelColor=1C1410"/>
     </a>
-    <br/><br/>
-    <sub>Angular 21 · Express 5 · Prisma · Stripe · Analytics · IA/n8n</sub>
     <br/><br/>
   </td>
   <td align="center" width="33%">
     <br/>
-    <a href="https://github.com/SamuelMarquezRuiz">
-      <img src="https://img.shields.io/badge/Samuel_Márquez_Ruiz-Backend_&_Android-D4B896?style=for-the-badge&labelColor=1C1410"/>
+    <a href="https://github.com/SamuelMarquezRuiz" target="_blank">
+      <img src="https://img.shields.io/badge/Samuel_Márquez_Ruiz-Full_Stack-D4B896?style=for-the-badge&labelColor=1C1410"/>
     </a>
-    <br/><br/>
-    <sub>Kotlin · Jetpack Compose · Room · Hilt · Retrofit · Express</sub>
     <br/><br/>
   </td>
   <td align="center" width="33%">
     <br/>
-    <img src="https://img.shields.io/badge/Lucas_Faura_Martín-UI/UX_&_Frontend-A0785A?style=for-the-badge&labelColor=1C1410"/>
-    <br/><br/>
-    <sub>Figma · Angular · Tailwind · Testing · Documentación · i18n</sub>
+    <a href="https://github.com/lucasfaura" target="_blank">
+      <img src="https://img.shields.io/badge/Lucas_Faura_Martín-Full_Stack-A0785A?style=for-the-badge&labelColor=1C1410"/>
+    </a>
     <br/><br/>
   </td>
 </tr>
@@ -226,24 +222,24 @@
 
 **Frontend & Mobile**
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=angular,kotlin,tailwind,figma,androidstudio&theme=dark&perline=5"/>
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=angular,kotlin,tailwind,figma,androidstudio,threejs&theme=dark&perline=6"/>
 </a>
 
 <br/><br/>
 
 **Backend & Infrastructure**
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,prisma,postgres&theme=dark&perline=5"/>
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,prisma,postgres,supabase&theme=dark&perline=6"/>
 </a>
 
 <br/><br/>
 
 **Servicios & DevOps**
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=firebase,aws,docker,github,python&theme=dark&perline=5"/>
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=firebase,aws,docker,github,python,vercel&theme=dark&perline=6"/>
 </a>
 
 </div>
@@ -257,13 +253,14 @@
 | Capa | Tecnología | Versión | Notas |
 |---|---|---|---|
 | **Web framework** | Angular | 21.x | Standalone · Signals · Lazy routes |
+| **Animaciones 3D** | Three.js + GSAP | — | Experiencias interactivas avanzadas |
 | **UI** | Tailwind CSS | v4 | Dark mode · responsive · i18n |
 | **Mobile** | Kotlin + Jetpack Compose | — | Material 3 · Hilt · Coil |
 | **Bridge nativo** | Capacitor | 7.4 | Cámara · Storage · Deep links |
 | **API** | Express | 5.x | ESM · Swagger · modular |
 | **Validación** | Zod | 4.x | Esquemas tipados end-to-end |
 | **ORM** | Prisma | 6.x | PostgreSQL · migraciones · seeds |
-| **Base de datos** | PostgreSQL | — | Supabase hosted · relaciones N:M |
+| **Base de datos** | PostgreSQL (Supabase) | — | Supabase hosted · relaciones N:M |
 | **Caché local** | Room | — | Android offline-first |
 | **Auth** | Firebase Auth | 11.x | JWT · OAuth · Admin SDK |
 | **Media** | Firebase Storage | — | Avatares, fotos, portadas IA |
@@ -272,7 +269,7 @@
 | **Analytics** | Python (pandas + numpy) | — | Datos sintéticos + GA4 |
 | **IA / Automatización** | n8n | — | Workflows · playlist builder |
 | **Seeding** | Google Books API | — | ~1000 libros · 47 categorías |
-| **Infra** | AWS EC2 + Docker + Caddy | — | HTTPS · Supabase · CI/CD |
+| **Infra & Hosting** | AWS EC2 + Docker + Vercel | — | EC2 para Backend, Vercel para Frontend |
 
 </details>
 
@@ -341,8 +338,8 @@ graph TD
 
 | Repositorio | Descripción | Stack principal |
 |---|---|---|
-| [`BookMatch-Proyecto-Intermodular`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular) | Monorepo principal — Web + Backend + Docs | Angular 21 · Express 5 · Prisma · Firebase |
-| [`BookMatch-Android`](https://github.com/SamuelMarquezRuiz/BookMatch-Android) | App Android nativa | Kotlin · Jetpack Compose · Room · Hilt |
+| <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular" target="_blank"><code>BookMatch-Proyecto-Intermodular</code></a> | Monorepo principal — Web + Backend + Docs | Angular 21 · Express 5 · Prisma · Firebase |
+| <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android" target="_blank"><code>BookMatch-Android</code></a> | App Android nativa | Kotlin · Jetpack Compose · Room · Hilt |
 
 </div>
 
@@ -358,10 +355,10 @@ graph TD
 
 | Artefacto | Enlace | Notas |
 |---|---|---|
-| **Frontend Web** | [bookmatch.club](https://www.bookmatch.club/) | Angular 21 · Vercel |
-| **API — Swagger UI** | [api.bookmatch.club/api-docs](https://api.bookmatch.club/api-docs) | AWS EC2 · Docker · Caddy |
-| **App Android (APK)** | [Releases · BookMatch-Android](https://github.com/SamuelMarquezRuiz/BookMatch-Android/releases) | APK disponible en GitHub Releases |
-| **Compodoc** | [book-match-docs.vercel.app](https://book-match-docs.vercel.app/) | Documentación Angular generada |
+| **Frontend Web** | <a href="https://www.bookmatch.club/" target="_blank">bookmatch.club</a> | Angular 21 · Vercel |
+| **API — Swagger UI** | <a href="https://api.bookmatch.club/api-docs" target="_blank">api.bookmatch.club/api-docs</a> | AWS EC2 · Docker · Caddy |
+| **App Android (APK)** | <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android/releases" target="_blank">Releases · BookMatch-Android</a> | APK disponible en GitHub Releases |
+| **Compodoc** | <a href="https://book-match-docs.vercel.app/" target="_blank">book-match-docs.vercel.app</a> | Documentación Angular generada |
 
 </div>
 
@@ -397,22 +394,22 @@ graph TD
 
 | Evidencia | Enlace |
 |---|---|
-| Schema Prisma | [`BookMatch-Backend/prisma/schema.prisma`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/prisma/schema.prisma) |
-| Migraciones | [`BookMatch-Backend/prisma/migrations/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/prisma/migrations) |
-| Seed (Google Books) | [`BookMatch-Backend/seed.ts`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/seed.ts) |
-| Scripts Python | [`BookMatch-Backend/scripts/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/scripts) |
-| Servicio catálogo (queries) | [`src/modules/catalog-books/catalog-books.service.ts`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/src/modules/catalog-books/catalog-books.service.ts) |
-| Room DAOs (Android) | [`BookMatch-Android/.../data/local/`](https://github.com/SamuelMarquezRuiz/BookMatch-Android) |
+| Schema Prisma | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/prisma/schema.prisma" target="_blank"><code>BookMatch-Backend/prisma/schema.prisma</code></a> |
+| Migraciones | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/prisma/migrations" target="_blank"><code>BookMatch-Backend/prisma/migrations/</code></a> |
+| Seed (Google Books) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/seed.ts" target="_blank"><code>BookMatch-Backend/seed.ts</code></a> |
+| Scripts Python | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/scripts" target="_blank"><code>BookMatch-Backend/scripts/</code></a> |
+| Servicio catálogo (queries) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/src/modules/catalog-books/catalog-books.service.ts" target="_blank"><code>src/modules/catalog-books/catalog-books.service.ts</code></a> |
+| Room DAOs (Android) | <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android" target="_blank"><code>BookMatch-Android/.../data/local/</code></a> |
 
 <br/>
 
 ---
 
-### Programación multimedia y dispositivos móviles — David Hormigo Ramírez
+### Programación multimedia y dispositivos móviles y Programación de servicios y procesos — David Hormigo Ramírez
 
 **Objetivos del módulo cubiertos**
 
-- **App Android nativa** (Samuel Márquez Ruiz): arquitectura MVVM, Kotlin, Jetpack Compose (Material Design 3), Hilt DI y Coil para imágenes.
+- **App Android nativa** arquitectura MVVM, Kotlin, Jetpack Compose (Material Design 3), Hilt DI y Coil para imágenes.
 - **Capas de la app Android:** `ui/` (screens Compose: catálogo, detalle, carrito, auth, perfil) · `data/local/` (Room DB + DAOs) · `data/remote/` (Retrofit + Gson) · `data/repository/` · `di/` (módulos Hilt).
 - **Deep links nativos:** `bookmatch://payment/success?session_id=...` para retomar el flujo de pago desde Stripe.
 - **Capacitor 7** en la web: bridge para acceso a cámara, galería y almacenamiento local; permite actualizar la foto de perfil en iOS/Android/navegador.
@@ -422,38 +419,11 @@ graph TD
 
 | Evidencia | Enlace |
 |---|---|
-| App Android completa | [BookMatch-Android](https://github.com/SamuelMarquezRuiz/BookMatch-Android) |
-| Screens Jetpack Compose | [`BookMatch-Android/.../ui/`](https://github.com/SamuelMarquezRuiz/BookMatch-Android) |
-| Room DB (DAOs, entidades) | [`BookMatch-Android/.../data/local/`](https://github.com/SamuelMarquezRuiz/BookMatch-Android) |
-| Capacitor config | [`BookMatch-Angular/capacitor.config.ts`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Angular/capacitor.config.ts) |
-| Subida de foto (Capacitor) | [`src/app/features/profile/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features/profile) |
-
-<br/>
-
----
-
-### Programación de servicios y procesos — David Hormigo Ramírez
-
-**Objetivos del módulo cubiertos**
-
-- **API REST asíncrona** con Express 5 + TypeScript (ESM): todos los controladores son `async/await` con manejo centralizado de errores.
-- **Procesamiento basado en eventos (Stripe Webhooks):** `POST /api/payments/webhook` recibe `checkout.session.completed`, verifica la firma criptográfica y ejecuta: creación de `Order`, actualización de stock y envío de correo de confirmación.
-- **Envío de correos vía SMTP** (`nodemailer`): disparado por webhook con plantilla HTML.
-- **Integración con n8n:** `POST /api/playlists/generate` y `POST /api/ai-chat/send-message` delegan en workflows de n8n que orquestan llamadas IA + SQL.
-- **Scripts Python independientes:** `seed_analytics.py` y `ga4_analytics.py` en entorno virtual (venv) dentro del contenedor Docker.
-- **CI/CD automatizado:** `.github/workflows/deploy-ec2-backend.yml` — push a `main` → SSH al EC2 → `git pull` + `docker compose build` + `docker compose up -d`.
-- **Contenedorización:** `Dockerfile` multi-etapa (Node + Prisma + Python/venv) y `docker-compose.yml`.
-
-**Evidencias en el repo**
-
-| Evidencia | Enlace |
-|---|---|
-| Webhook Stripe | [`src/modules/payments/payments.service.ts`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/src/modules/payments/payments.service.ts) |
-| Integración n8n | [`src/modules/playlists/playlists.service.ts`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/src/modules/playlists/playlists.service.ts) |
-| Scripts Python | [`BookMatch-Backend/scripts/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/scripts) |
-| Dockerfile | [`BookMatch-Backend/Dockerfile`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/Dockerfile) |
-| CI/CD workflow | [`.github/workflows/deploy-ec2-backend.yml`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/.github/workflows/deploy-ec2-backend.yml) |
-| Workflows n8n | [`BookMatch-Angular/n8n/workflows/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/n8n/workflows) |
+| App Android completa | <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android" target="_blank">BookMatch-Android</a> |
+| Screens Jetpack Compose | <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android" target="_blank"><code>BookMatch-Android/.../ui/</code></a> |
+| Room DB (DAOs, entidades) | <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android" target="_blank"><code>BookMatch-Android/.../data/local/</code></a> |
+| Capacitor config | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Angular/capacitor.config.ts" target="_blank"><code>BookMatch-Angular/capacitor.config.ts</code></a> |
+| Subida de foto (Capacitor) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features/profile" target="_blank"><code>src/app/features/profile/</code></a> |
 
 <br/>
 
@@ -463,11 +433,11 @@ graph TD
 
 **Objetivos del módulo cubiertos**
 
+- **Dashboard analítico para administradores (/analytics):** diseño e implementación visual de métricas.
+- **Segmentación de Mercado:** <a href="./Segmentaci%C3%B3n%20Mercado%20BookMatch%20PowerBI.pdf" target="_blank">Ver documento PowerBI (PDF)</a>.
 - **Angular 21 standalone:** componentes sin `NgModule`, `@if`/`@for`, signals, lazy loading y `HttpClient` con interceptors.
 - **Tailwind CSS v4:** sistema de utilidades responsive (grid, flex), dark mode, tipografía y paleta de colores consistente.
-- **Componentes reutilizables:** `header`, `footer`, `carousel`, `loader`, `comment-thread`, `phone-input`, `book-form`, `categories-selector`.
 - **Internacionalización (i18n):** `ngx-translate` con ficheros ES/EN en `src/assets/i18n/`.
-- **Diseño Figma:** wireframes y prototipo de alta fidelidad.
 - **Pantallas destacadas:** landing con animaciones, dashboard Analytics (Chart.js), AI Chat con panel lateral deslizable y drag-to-close, playlists con Drag & Drop (Angular CDK), foros con comentarios anidados, recuperación de contraseña con UX Stripe-like.
 - **Jetpack Compose (Android):** pantallas Material Design 3, tema claro/oscuro y navegación con `NavController`.
 
@@ -475,13 +445,13 @@ graph TD
 
 | Evidencia | Enlace |
 |---|---|
-| Features Angular (todas las pantallas) | [`src/app/features/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features) |
-| Componentes compartidos | [`src/app/shared/components/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/shared) |
-| i18n (ES/EN) | [`src/assets/i18n/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/assets/i18n) |
-| Dashboard Analytics (Chart.js) | [`src/app/pages/analytics/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/pages/analytics) |
-| AI Chat (panel lateral) | [`src/app/features/ai-chat/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features/ai-chat) |
-| Playlists (CDK Drag & Drop) | [`src/app/features/playlists/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features/playlists) |
-| Screens Android (Compose) | [`BookMatch-Android/.../ui/`](https://github.com/SamuelMarquezRuiz/BookMatch-Android) |
+| Features Angular (todas las pantallas) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features" target="_blank"><code>src/app/features/</code></a> |
+| Componentes compartidos | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/shared" target="_blank"><code>src/app/shared/components/</code></a> |
+| i18n (ES/EN) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/assets/i18n" target="_blank"><code>src/assets/i18n/</code></a> |
+| Dashboard Analytics (Chart.js) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/pages/analytics" target="_blank"><code>src/app/pages/analytics/</code></a> |
+| AI Chat (panel lateral) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features/ai-chat" target="_blank"><code>src/app/features/ai-chat/</code></a> |
+| Playlists (CDK Drag & Drop) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/features/playlists" target="_blank"><code>src/app/features/playlists/</code></a> |
+| Screens Android (Compose) | <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android" target="_blank"><code>BookMatch-Android/.../ui/</code></a> |
 
 <br/>
 
@@ -496,17 +466,17 @@ graph TD
 - **Middleware transversal:** auth Bearer (Firebase Admin JWT + sync PostgreSQL), validación Zod, rate limiting, Helmet, CORS, Winston y manejador de errores centralizado.
 - **Integración de servicios:** Firebase Admin SDK, Stripe SDK, Google Books API, n8n, SMTP.
 - **Infraestructura de producción:** AWS EC2 (Ubuntu) + Docker + Caddy (TLS automático Let's Encrypt) + Supabase + CI/CD GitHub Actions.
-- **Observabilidad:** logs Winston estructurados, health check `GET /health`.
+- **Observabilidad:** health check `GET /health`.
 
 **Evidencias en el repo**
 
 | Evidencia | Enlace |
 |---|---|
-| App Express | [`BookMatch-Backend/src/app.ts`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/src/app.ts) |
-| Módulos de negocio | [`BookMatch-Backend/src/modules/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/src/modules) |
-| Middleware | [`BookMatch-Backend/src/middleware/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/src/middleware) |
-| Dockerfile + CI/CD | [`BookMatch-Backend/Dockerfile`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/Dockerfile) |
-| Swagger UI (producción) | [api.bookmatch.club/api-docs](https://api.bookmatch.club/api-docs) |
+| App Express | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/src/app.ts" target="_blank"><code>BookMatch-Backend/src/app.ts</code></a> |
+| Módulos de negocio | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/src/modules" target="_blank"><code>BookMatch-Backend/src/modules/</code></a> |
+| Middleware | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/src/middleware" target="_blank"><code>BookMatch-Backend/src/middleware/</code></a> |
+| Dockerfile + CI/CD | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/blob/main/BookMatch-Backend/Dockerfile" target="_blank"><code>BookMatch-Backend/Dockerfile</code></a> |
+| Swagger UI (producción) | <a href="https://api.bookmatch.club/api-docs" target="_blank">api.bookmatch.club/api-docs</a> |
 
 <br/>
 
@@ -544,9 +514,9 @@ graph TD
 
 | Evidencia | Enlace |
 |---|---|
-| Dashboard Analytics (frontend) | [`src/app/pages/analytics/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/pages/analytics) |
-| Módulo analytics (backend) | [`src/modules/analytics/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/src/modules/analytics) |
-| Scripts Python (pandas + numpy) | [`BookMatch-Backend/scripts/`](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/scripts) |
+| Dashboard Analytics (frontend) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Angular/src/app/pages/analytics" target="_blank"><code>src/app/pages/analytics/</code></a> |
+| Módulo analytics (backend) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/src/modules/analytics" target="_blank"><code>src/modules/analytics/</code></a> |
+| Scripts Python (pandas + numpy) | <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular/tree/main/BookMatch-Backend/scripts" target="_blank"><code>BookMatch-Backend/scripts/</code></a> |
 
 **Limitaciones y líneas futuras:** exportación de reportes a PDF/Excel, alertas automáticas por umbral de KPIs, integración con BI externo.
 
@@ -560,10 +530,10 @@ graph TD
 
 | Documento | Descripción | Enlace |
 |---|---|---|
-| **Documentación completa (PDF)** | Exportación de Confluence: arquitectura, módulos, API, deployment, base de datos, seguridad | *(adjuntar PDF)* |
-| **Wiki Confluence** | Documentación viva del proyecto | [bookmatch.atlassian.net](https://bookmatch.atlassian.net) |
-| **Swagger UI** | Documentación interactiva de la API REST | [api.bookmatch.club/api-docs](https://api.bookmatch.club/api-docs) |
-| **Compodoc** | Documentación del código Angular | [book-match-docs.vercel.app](https://book-match-docs.vercel.app/) |
+| **Documentación completa (PDF)** | Exportación de Confluence: arquitectura, módulos, API, deployment, base de datos, seguridad | <a href="./Documentaci%C3%B3n-Completa-Confluence.pdf" target="_blank">Documentación-Completa-Confluence.pdf</a> |
+| **Wiki Confluence** | Documentación viva del proyecto | <a href="https://bookmatch.atlassian.net" target="_blank">bookmatch.atlassian.net</a> |
+| **Swagger UI** | Documentación interactiva de la API REST | <a href="https://api.bookmatch.club/api-docs" target="_blank">api.bookmatch.club/api-docs</a> |
+| **Compodoc** | Documentación del código Angular | <a href="https://book-match-docs.vercel.app/" target="_blank">book-match-docs.vercel.app</a> |
 
 <br/>
 
@@ -579,10 +549,10 @@ El proyecto se ha gestionado con **Jira SCRUM** a lo largo de **10 sprints** (oc
 
 | Métrica | Valor |
 |---|---|
-| **Issues totales** | 231+ (SCRUM-1 → SCRUM-231) |
-| **Sprints completados** | 10 |
-| **Estados** | Finalizada · En revisión · En curso |
-| **Tipos** | Épicas · Historias · Subtareas · Features |
+| **Sprints ejecutados** | 10 |
+| **Subtareas totales** | 155 |
+| **Story points acumulados** | 379 |
+| **Tasa global de completado** | 100% |
 
 </div>
 
@@ -607,8 +577,8 @@ El proyecto se ha gestionado con **Jira SCRUM** a lo largo de **10 sprints** (oc
 
 | Documento | Enlace |
 |---|---|
-| **Resumen Jira (PDF)** | *(adjuntar exportación PDF de Jira con estadísticas por persona, tablero y burndown)* |
-| **Tablero SCRUM** | [bookmatch.atlassian.net](https://bookmatch.atlassian.net) |
+| **Resumen Jira (PDF)** | <a href="./BookMatch%20—%20Gesti%C3%B3n%20SCRUM.pdf" target="_blank">BookMatch — Gestión SCRUM.pdf</a> |
+| **Tablero SCRUM** | <a href="https://bookmatch.atlassian.net" target="_blank">bookmatch.atlassian.net</a> |
 
 <br/>
 
@@ -624,7 +594,7 @@ La documentación del código Angular se genera con **Compodoc** y está despleg
 
 | Recurso | Enlace |
 |---|---|
-| **Compodoc desplegado** | [book-match-docs.vercel.app](https://book-match-docs.vercel.app/) |
+| **Compodoc desplegado** | <a href="https://book-match-docs.vercel.app/" target="_blank">book-match-docs.vercel.app</a> |
 | **Cobertura documentada** | 45 Components · 18 Injectables · 77 Interfaces · 2 Directives |
 
 </div>
