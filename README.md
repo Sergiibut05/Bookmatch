@@ -81,7 +81,7 @@
   <td align="center" width="33%">
     <br/>
     <a href="https://github.com/Sergiibut05" target="_blank">
-      <img src="https://img.shields.io/badge/Sergii_Buturlia-Full_Stack-C8956C?style=for-the-badge&labelColor=1C1410"/>
+      <img src="https://img.shields.io/badge/Sergii_Butrii-Full_Stack-C8956C?style=for-the-badge&labelColor=1C1410"/>
     </a>
     <br/><br/>
   </td>
